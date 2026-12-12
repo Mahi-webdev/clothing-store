@@ -3,201 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>URBAN WEAR | Fashion Store</title>
-
+<title>EXCEL MEN'S WEAR | Concept Store</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f8f8f8;
-    color: #222;
-}
-
-header {
-    background: #111;
-    color: white;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 25px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 25px;
-}
-
-.hero {
-    min-height: 450px;
-    background: linear-gradient(90deg, #0009, #0003),
-    url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600');
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    align-items: center;
-    padding: 8%;
-    color: white;
-}
-
-.hero h1 {
-    font-size: clamp(40px, 7vw, 65px);
-    margin-bottom: 15px;
-}
-
-.hero p {
-    font-size: 18px;
-    margin-bottom: 25px;
-}
-
-.btn {
-    background: white;
-    color: black;
-    padding: 14px 28px;
-    text-decoration: none;
-    display: inline-block;
-    font-weight: bold;
-}
-
-.section {
-    padding: 65px 8%;
-    text-align: center;
-}
-
-.section h2 {
-    font-size: 32px;
-    margin-bottom: 35px;
-}
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-}
-
-.card {
-    background: white;
-    padding-bottom: 20px;
-    box-shadow: 0 4px 15px #00000010;
-}
-
-.card img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-}
-
-.card h3 {
-    margin: 15px 0 8px;
-}
-
-.price {
-    color: #777;
-    font-weight: bold;
-}
-
-.contact {
-    background: #111;
-    color: white;
-    padding: 60px 20px;
-    text-align: center;
-}
-
-.contact p {
-    margin: 15px;
-}
-
-footer {
-    background: #080808;
-    color: #aaa;
-    text-align: center;
-    padding: 20px;
-}
-
-@media(max-width: 600px) {
-    header {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    nav a {
-        margin: 0 8px;
-        font-size: 14px;
-    }
-
-    .hero {
-        min-height: 380px;
-    }
-}
+:root{--ink:#171717;--muted:#777;--paper:#f7f6f2;--accent:#c7a56a;--line:#e8e5de}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}.top{background:#171717;color:#fff;text-align:center;padding:9px 16px;font-size:11px;letter-spacing:2px}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.logo{font-weight:900;letter-spacing:2px;font-size:20px}.logo span{color:var(--accent)}nav{display:flex;gap:28px;font-size:12px;letter-spacing:1px;text-transform:uppercase}nav a:hover{color:#a17c42}.bag{border:1px solid var(--line);padding:10px 14px;font-size:12px}
+.hero{min-height:520px;display:grid;grid-template-columns:1fr 1fr;background:#20201e;color:white}
+.hero-copy{padding:90px 10% 70px 14%;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--accent);text-transform:uppercase}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(46px,6vw,76px);line-height:1.02;margin:22px 0}
+.hero p{color:#c9c7c2;line-height:1.8;max-width:390px;font-size:14px}
+.btn{display:inline-block;background:var(--accent);color:#171717;padding:15px 24px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;margin-top:22px;width:max-content}
+.hero-art{background:linear-gradient(135deg,#d8d0c2,#8e8170);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;min-height:400px}
+.hero-art:before{content:"";position:absolute;width:260px;height:390px;background:linear-gradient(110deg,#272a2b,#555958 48%,#242728);border-radius:110px 110px 25px 25px;top:70px;left:50%;transform:translateX(-50%);box-shadow:25px 25px 50px #514b4266}
+.hero-art:after{content:"EXCEL";position:absolute;bottom:35px;right:35px;font-family:Georgia,serif;font-size:50px;color:#fff9;letter-spacing:8px}
+.art-label{position:absolute;top:35px;left:35px;color:#fff;font-size:10px;letter-spacing:3px}
+.section{padding:76px 7%}.section-head{text-align:center;margin-bottom:38px}.section-head small{color:#a17c42;letter-spacing:3px;font-size:10px}.section-head h2{font:400 38px Georgia,serif;margin:12px 0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;padding-bottom:20px}.product-art{height:290px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.product-art span{font-size:11px;letter-spacing:2px;color:#ffffffcc;z-index:1}
+.shirt{background:linear-gradient(145deg,#d9d4cb,#aaa092)}.tee{background:linear-gradient(145deg,#bfc7c4,#7e8a84)}.trouser{background:linear-gradient(145deg,#d2c6b4,#8e806f)}
+.product-art:before{content:"";width:125px;height:185px;background:#252525;clip-path:polygon(22% 0,38% 8%,62% 8%,78% 0,100% 20%,82% 38%,75% 29%,75% 100%,25% 100%,25% 29%,18% 38%,0 20%);filter:drop-shadow(12px 15px 10px #3335)}
+.tee:before{background:#e8e6df}.trouser:before{width:110px;height:210px;background:#303c46;clip-path:polygon(10% 0,90% 0,85% 100%,55% 100%,50% 42%,45% 100%,15% 100%)}
+.info{padding:18px 18px 0}.info h3{font-size:14px;margin:0 0 8px}.info p{font-size:12px;color:var(--muted);margin:0}.price{font-weight:bold;margin-top:12px;font-size:13px}
+.about{background:#eae7df;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about h2{font:400 42px Georgia,serif;margin:12px 0}.about p{color:#666;line-height:1.9;font-size:14px}.about-box{background:#272725;color:white;padding:55px 45px;text-align:center}.about-box strong{font:400 42px Georgia,serif;display:block;color:var(--accent)}.about-box span{font-size:10px;letter-spacing:2px}
+.contact{text-align:center;background:#fff}.contact p{color:var(--muted);line-height:1.8}.contact .btn{margin:18px auto 0}
+footer{background:#171717;color:#aaa;padding:28px 7%;display:flex;justify-content:space-between;gap:20px;font-size:11px;letter-spacing:1px}
+.note{text-align:center;background:#fff4d9;color:#735b2f;padding:10px;font-size:11px}
+@media(max-width:760px){header{padding:0 5%;height:66px}nav{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 9%}.hero-art{min-height:340px}.products{grid-template-columns:1fr 1fr}.product-art{height:220px}.about{grid-template-columns:1fr;gap:28px}.section{padding:55px 6%}}
+@media(max-width:460px){.products{grid-template-columns:1fr}.product-art{height:280px}footer{flex-direction:column;text-align:center}}
 </style>
 </head>
-
 <body>
-
+<div class="top">A CONCEPT WEBSITE DESIGN · SYLHET, BANGLADESH</div>
 <header>
-    <div class="logo">URBAN WEAR.</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#products">Products</a>
-        <a href="#contact">Contact</a>
-    </nav>
+  <a class="logo" href="#">EXCEL<span>.</span></a>
+  <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="bag" href="#collection">SHOP NOW ↗</a>
 </header>
-
+<main>
 <section class="hero" id="home">
-    <div>
-        <h1>STYLE YOUR<br>OWN STORY.</h1>
-        <p>Discover your style. Wear your confidence.</p>
-        <a href="#products" class="btn">EXPLORE COLLECTION</a>
-    </div>
+  <div class="hero-copy">
+    <div class="eyebrow">Everyday style. Refined.</div>
+    <h1>Dress well.<br>Feel confident.</h1>
+    <p>Discover a considered collection of men's essentials, made for everyday confidence and effortless style.</p>
+    <a class="btn" href="#collection">Explore collection</a>
+  </div>
+  <div class="hero-art"><div class="art-label">NEW SEASON / MENSWEAR</div></div>
 </section>
-
-<section class="section" id="products">
-    <h2>OUR COLLECTION</h2>
-
-    <div class="products">
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-shirt">
-            <h3>Classic T-Shirt</h3>
-            <p class="price">৳650</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Fashion outfit">
-            <h3>Streetwear Outfit</h3>
-            <p class="price">৳1,200</p>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Jeans">
-            <h3>Classic Jeans</h3>
-            <p class="price">৳1,500</p>
-        </div>
-
-    </div>
+<section class="section" id="collection">
+  <div class="section-head"><small>THE EDIT</small><h2>Featured Collection</h2></div>
+  <div class="products">
+    <article class="card"><div class="product-art shirt"><span>ESSENTIAL SHIRT</span></div><div class="info"><h3>Classic Casual Shirt</h3><p>Clean lines · Everyday comfort</p><div class="price">৳ 1,250</div></div></article>
+    <article class="card"><div class="product-art tee"><span>DAILY ESSENTIAL</span></div><div class="info"><h3>Premium Basic T-Shirt</h3><p>Minimal style · Soft feel</p><div class="price">৳ 650</div></div></article>
+    <article class="card"><div class="product-art trouser"><span>SMART CASUAL</span></div><div class="info"><h3>Classic Slim Trouser</h3><p>Versatile fit · Modern look</p><div class="price">৳ 1,450</div></div></article>
+  </div>
 </section>
-
-<section class="contact" id="contact">
-    <h2>LET'S CONNECT</h2>
-    <p>Interested in our collection?</p>
-    <p>Email: yourstore@example.com</p>
-    <p>Bangladesh</p>
+<section class="section about" id="about">
+  <div><div class="eyebrow">A little about us</div><h2>Style that speaks for you.</h2><p>A clean, modern shopping experience for men who appreciate simple design and thoughtful details. Visit us in Sylhet and discover your next everyday favourite.</p></div>
+  <div class="about-box"><strong>EXCEL</strong><span>MEN'S WEAR · SYLHET</span></div>
 </section>
-
-<footer>
-    © 2026 URBAN WEAR. All rights reserved.
-</footer>
-
+<section class="section contact" id="contact">
+  <div class="section-head"><small>COME SAY HELLO</small><h2>Find your style.</h2></div>
+  <p>Visit our store in Sylhet.<br>For product availability and enquiries, contact the store directly.</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Excel+Mens+Wear+Sylhet" target="_blank" rel="noopener">Find us in Sylhet</a>
+</section>
+</main>
+<div class="note">Demo concept only — sample products, prices and descriptions are placeholders, not verified store inventory.</div>
+<footer><span>EXCEL MEN'S WEAR — CONCEPT DEMO</span><span>Designed by MAHI-WEBDEV</span></footer>
 </body>
 </html>
